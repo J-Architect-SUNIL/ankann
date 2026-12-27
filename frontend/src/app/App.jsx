@@ -1,7 +1,8 @@
 function App() {
   return (
     <main>
-      <h1>Frontend</h1>
+      <h1>Frontend is running</h1>
+      <p>Your React application is ready for development.</p>
     </main>
   )
 }
